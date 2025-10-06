@@ -1,4 +1,12 @@
-# Time Series Analysis, Forecasting and Real-Time Dashboards Workshop
+# 🕐 Time Series Analysis, Forecasting and Real-Time Dashboards Workshop
+
+[![CI/CD Pipeline](https://github.com/hssling/Time_Series_Analysis_Forecasting_Dashboards/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/hssling/Time_Series_Analysis_Forecasting_Dashboards/actions/workflows/ci-cd.yml)
+[![GitHub Pages](https://github.com/hssling/Time_Series_Analysis_Forecasting_Dashboards/actions/workflows/pages.yml/badge.svg)](https://github.com/hssling/Time_Series_Analysis_Forecasting_Dashboards/actions/workflows/pages.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Made%20with-Streamlit-FF4B4B.svg)](https://streamlit.io/)
+
+🧠 **Master Time Series Analysis & Forecasting** • 📊 **Build Interactive Dashboards** • 🚀 **Deploy Production Systems**
 
 ## Overview
 
@@ -71,12 +79,44 @@ By the end of this workshop, participants will be able to:
 - **Streamlit**: Interactive web applications
 - **Plotly/Dash**: Advanced visualizations
 
-## Getting Started
+## 🚀 Quick Start & Deployment Options
 
-1. Clone this repository
-2. Install the required dependencies: `pip install -r requirements.txt`
-3. Run the workshop application: `streamlit run app.py`
-4. Open your browser to `http://localhost:8501`
+### Option 1: GitHub Pages (Online Documentation)
+**🎯 Visit the workshop**: [https://hssling.github.io/Time_Series_Analysis_Forecasting_Dashboards/](https://hssling.github.io/Time_Series_Analysis_Forecasting_Dashboards/)
+
+- Complete session content and exercises
+- Interactive HTML documentation
+- No installation required
+
+### Option 2: Interactive Streamlit App
+#### 🔄 Local Installation (Recommended)
+```bash
+# Clone the repository
+git clone https://github.com/hssling/Time_Series_Analysis_Forecasting_Dashboards.git
+cd Time_Series_Analysis_Forecasting_Dashboards
+
+# Install dependencies
+python setup.py  # or: pip install -r requirements.txt
+
+# Run the interactive workshop
+streamlit run app.py
+```
+Open: `http://localhost:8501` for the full workshop experience with:
+- Real-time data exploration and forecasting
+- Interactive anomaly detection
+- Dynamic visualizations and charts
+- Step-by-step learning modules
+
+#### 🌐 Streamlit Cloud Deployment
+Deploy to free cloud hosting:
+1. Fork this repository
+2. Connect your GitHub to [Streamlit Cloud](https://share.streamlit.io/)
+3. Deploy the app in minutes - no server setup required
+
+### Option 3: Educational Content Only
+- View session materials on GitHub Pages
+- Download and run Jupyter exercises locally
+- Access quizzes and assessment materials
 
 ## Repository Structure
 
