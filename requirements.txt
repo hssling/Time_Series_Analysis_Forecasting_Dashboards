@@ -1,0 +1,103 @@
+# Time Series Analysis Workshop Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Data Science and Time Series Libraries
+pandas>=1.5.0
+numpy>=1.21.0
+scipy>=1.7.0
+statsmodels>=0.13.0
+scikit-learn>=1.1.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Visualization and Dashboard Libraries
+streamlit>=1.10.0
+plotly>=5.8.0
+bokeh>=2.4.0
+altair>=4.2.0
+
+# Forecasting and ML Libraries
+prophet>=1.1.0
+pmdarima>=1.8.0
+lightgbm>=3.3.0
+xgboost>=1.6.0
+catboost>=1.0.0
+
+# Deep Learning Libraries (Optional - Advanced Section)
+tensorflow>=2.8.0
+torch>=1.12.0
+keras>=2.8.0
+
+# Time Series Specific Libraries
+tslearn>=0.5.0
+tsfresh>=0.19.0
+sktime>=0.11.0
+darts>=0.21.0
+
+# Data Handling and I/O
+openpyxl>=3.0.0
+xlrd>=2.0.0
+requests>=2.27.0
+
+# Development and Testing
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.9.0
+
+# Utility Libraries
+joblib>=1.1.0
+tqdm>=4.62.0
+pytz>=2021.3
+
+# Optional: Cloud and Deployment
+# boto3>=1.20.0        # AWS
+# azure-storage-blob>=12.8.0  # Azure
+# google-cloud-storage>=1.42.0  # GCP
+
+# Optional: Database Connectors
+# sqlalchemy>=1.4.0
+# psycopg2-binary>=2.9.0  # PostgreSQL
+# pymysql>=1.0.0        # MySQL
+
+# Web Scraping (for data collection exercises)
+beautifulsoup4>=4.10.0
+lxml>=4.7.0
+
+# API Development (if building REST APIs)
+fastapi>=0.70.0
+uvicorn>=0.15.0
+
+# Additional Analysis Libraries
+yfinance>=0.1.70      # Financial data
+fredapi>=0.4.3        # Federal Reserve data
+alphavantage>=0.4.1   # Stock market data
+
+# Quality Assurance
+pytest>=6.2.0
+black>=21.0.0         # Code formatting
+flake8>=4.0.0         # Linting
+
+# Jupyter Extensions (Optional)
+# jupyterlab>=3.2.0
+# jupyter-contrib-nbextensions>=0.5.1
+
+# Environment Management
+pip>=21.0.0
+wheel>=0.37.0
+setuptools>=58.0.0
+
+# Documentation
+sphinx>=4.3.0         # For generating documentation
+nbsphinx>=0.8.0       # Jupyter notebook support in Sphinx
+
+# Performance Monitoring
+memory_profiler>=0.58.0
+line_profiler>=3.4.0
+
+# Interactive Learning (for exercises)
+ipywidgets>=7.6.0
+widgetsnbextension>=3.5.0
+
+# Version Compatibility
+# Python 3.8 or higher required
+# Compatible with macOS, Windows, Linux
